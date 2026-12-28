@@ -1,16 +1,33 @@
-## Hi there 👋
+![YANKARDEV · Backend Developer. Un camión recorre una carretera que se convierte en un circuito.](./yankardev.png)
 
-<!--
-**yankardev/yankardev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Yancarlos Calderón 👋
 
-Here are some ideas to get you started:
+**Desarrollador backend junior** · Trujillo, Perú
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Llevo más de diez años trabajando en transporte de carga pesada, entre la supervisión de flota y el control de combustible. Hoy desarrollo APIs REST con **Java y Spring Boot** y aplicaciones web con **C# y .NET**.
+
+En el trabajo aprendí a preguntar quién conduce, qué unidad está disponible y cuántos galones se cargaron en cada viaje. En mis proyectos, esas preguntas se convierten en validaciones y pruebas automatizadas.
+
+## [SITRAC 360](https://github.com/yankardev/sitrac360) · Programación de viajes
+
+**¿Qué pasa si intentan asignar un segundo viaje a un conductor ocupado?**
+
+[![Ejemplo de SITRAC 360. Una solicitud POST a /api/programaciones devuelve 409 Conflict si el conductor ya tiene una programación activa.](./programacion.svg)](https://github.com/yankardev/sitrac360/blob/master/programacion-service/src/main/java/com/yankardev/sitrac/programacion/infrastructure/adapter/in/rest/ProgramacionController.java)
+
+El servicio revisa la disponibilidad antes de guardar el viaje. Si el conductor ya tiene una programación activa, la API responde con `409 Conflict`. La prueba con **JUnit y Mockito** comprueba el mensaje de error y verifica que el sistema no guarde la segunda asignación ni envíe notificaciones.
+
+[Ver la validación](https://github.com/yankardev/sitrac360/blob/master/programacion-service/src/main/java/com/yankardev/sitrac/programacion/application/service/ProgramacionService.java#L217-L249) · [Ver la respuesta HTTP](https://github.com/yankardev/sitrac360/blob/master/programacion-service/src/main/java/com/yankardev/sitrac/programacion/infrastructure/adapter/in/rest/ApiExceptionHandler.java) · [Ver la prueba](https://github.com/yankardev/sitrac360/blob/master/programacion-service/src/test/java/com/yankardev/sitrac/programacion/application/service/ProgramacionServiceTest.java#L35-L55)
+
+## Otros proyectos
+
+| Proyecto | Qué resuelve | Ejemplo de código |
+| --- | --- | --- |
+| [SisTransp](https://github.com/yankardev/SisTransp) | Registra los galones y el precio de cada abastecimiento por viaje. | [C# y SQL Server](https://github.com/yankardev/SisTransp/blob/master/SisTransp.Infraestructura/Repositorios/CombustibleRepositorio.cs) |
+| [SIGIP](https://github.com/yankardev/SIGIP) | Evita duplicar notificaciones si recibe otra vez el mismo evento de pedido. | [Spring Boot y RabbitMQ](https://github.com/yankardev/SIGIP/blob/main/backend/notification-service/src/main/java/pe/edu/cibertec/sigip/notificationservice/service/NotificacionService.java) |
+| [Clinexa](https://github.com/yankardev/clinexa) | Distingue una cita confirmada de un horario retenido durante el pago. | [Pruebas con JUnit](https://github.com/yankardev/clinexa/blob/main/src/test/java/pe/clinexa/ReglaHorarioTest.java) |
+
+## Tecnologías que uso
+
+`Java 21` `Spring Boot` `C#` `ASP.NET MVC` `MySQL` `SQL Server` `RabbitMQ` `Docker` `Git` `JUnit` `Mockito`
+
+Estudié Computación e Informática en **Cibertec** y busco una oportunidad como **desarrollador backend junior**.

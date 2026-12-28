@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="173" viewBox="0 0 1000 173" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">SITRAC 360 · Validación de disponibilidad</title>
+  <desc id="descripcion">Ejemplo de una solicitud POST a /api/programaciones para el conductor 10. Si ya tiene una programación activa, la API responde con 409 Conflict.</desc>
+  <style>
+    text { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace }
+    .title { font-size: 18px; letter-spacing: 2px; font-weight: 600 }
+    .line { font-size: 28px; font-weight: 500 }
+    .body { font-size: 24px; font-weight: 500 }
+    .accent { fill:#41f89a; font-weight:700 }
+    .plain { fill:#eefdf7 }
+    .dim { fill:#b0ccbf }
+    .cursor { opacity:0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { animation: request 9s steps(19,end) 2 }
+      .cursor { animation: caret 9s steps(19,end) 2 }
+      .response { animation: answer 9s ease-out 2 }
+      .lamp { animation: pulse 9s ease 2 }
+      @keyframes request {
+        0%,3% { width:0px }
+        24%,100% { width:332px }
+      }
+      @keyframes caret {
+        0%,3% { transform:translateX(0px); opacity:1 }
+        24% { transform:translateX(332px); opacity:1 }
+        24.1%,100% { transform:translateX(332px); opacity:0 }
+      }
+      @keyframes answer {
+        0%,29% { opacity:0; transform:translateY(4px) }
+        35%,96% { opacity:1; transform:translateY(0px) }
+        100% { opacity:1; transform:translateY(0px) }
+      }
+      @keyframes pulse { 0%,25%,44%,100% { opacity:0 } 34% { opacity:.4 } }
+    }
+  </style>
+  <defs>
+    <clipPath id="txt"><rect class="reveal" x="148" y="57" width="332" height="49"/></clipPath>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2=".3">
+      <stop stop-color="#06150f"/><stop offset="1" stop-color="#0b211a"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" rx="16" width="998" height="171" fill="url(#bg)" stroke="#285043" stroke-width="2"/>
+  <circle class="lamp" cx="38" cy="31" r="13" fill="#41f89a" opacity="0"/>
+  <circle cx="38" cy="31" r="5.5" fill="#41f89a"/>
+  <text class="title dim" x="59" y="38">SITRAC 360</text>
+  <text class="title dim" x="964" y="38" text-anchor="end">EJEMPLO DE API REST</text>
+  <path d="M32 55 H968" stroke="#29473b"/>
+  <path d="m35 74 10 9-10 9" fill="none" stroke="#55ed9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+  <text x="61" y="93" class="line accent">POST</text>
+  <text x="149" y="93" class="line plain" clip-path="url(#txt)">/api/programaciones</text>
+  <rect class="cursor" x="150" y="70" width="3" height="29" fill="#6cffad"/>
+  <text x="965" y="92" class="body dim" text-anchor="end">conductorId = 10</text>
+  <g class="response">
+    <path stroke="#bdd4c7" d="M34 119 v12 h13 m-6-6 6 6-6 6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="61" y="140" class="body" font-weight="700" fill="#ffcf80">409 Conflict</text>
+    <path d="M254 119 V144" stroke="#416253" stroke-width="2"/>
+    <text x="277" y="140" class="body plain">El conductor ya tiene una programación activa</text>
+  </g>
+</svg>
