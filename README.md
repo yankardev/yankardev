@@ -8,6 +8,8 @@ Construyo APIs REST con **Java y Spring Boot** y aplicaciones web con **C# y .NE
 
 Después de más de diez años en el transporte de carga pesada, hoy desarrollo herramientas para resolver problemas que conozco de primera mano. En **SisTransp** creé un módulo para registrar los galones de combustible y el costo de cada abastecimiento por viaje. En **SITRAC 360** trabajé con mi equipo para que el sistema valide la disponibilidad de conductores y unidades antes de confirmar un viaje.
 
+![Terminal de YankarDev. Programo APIs, automatizo pruebas y comparto lo que aprendo.](./media/terminal.svg)
+
 ## [SITRAC 360](https://github.com/yankardev/sitrac360) · Programación de viajes
 
 **¿Qué pasa si intentan asignar un segundo viaje a un conductor ocupado?**
@@ -28,7 +30,22 @@ El servicio revisa la disponibilidad antes de guardar el viaje. Si el conductor 
 
 ## Tecnologías que uso
 
-`Java 21` `Spring Boot` `C#` `ASP.NET MVC` `MySQL` `SQL Server` `RabbitMQ` `Docker` `Git` `JUnit` `Mockito`
+![Java 21, Spring Boot, C#, ASP.NET MVC, JUnit, MySQL, SQL Server, RabbitMQ, Docker y Git.](./media/tecnologias.svg)
+
+## Mi actividad en GitHub
+
+[![Contribuciones de los últimos 365 días, rachas y lenguajes principales. Una serpiente verde recorre los días con actividad.](https://raw.githubusercontent.com/yankardev/yankardev/actividad/actividad.svg)](https://github.com/yankardev/yankardev/blob/actividad/actividad.svg)
+
+<details>
+<summary>Cómo se calculan las cifras</summary>
+
+El calendario muestra mis contribuciones públicas de los últimos 365 días según GitHub. Una racha cuenta los días consecutivos con actividad. Si hoy todavía no he contribuido, conservo la racha de ayer hasta que termine el día.
+
+La gráfica agrupa mis repositorios públicos por su lenguaje principal. Cada proyecto cuenta una vez. Excluyo las copias de otros repositorios (*forks*), este perfil y los proyectos sin lenguaje identificado.
+
+[Ver cómo genero el gráfico](./scripts/actividad.py) · [Ver las actualizaciones diarias](https://github.com/yankardev/yankardev/actions/workflows/perfil.yml)
+
+</details>
 
 ## Por qué comparto mis proyectos
 
