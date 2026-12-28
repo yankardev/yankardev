@@ -1,0 +1,52 @@
+name: Actualizar actividad del perfil
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'  # 01:17 en Lima
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/perfil.yml'
+      - 'scripts/actividad.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actividad-publica
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    if: github.repository == 'yankardev/yankardev' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Obtener la versión publicada
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Consultar GitHub y dibujar la actividad
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/actividad.py
+
+      - name: Publicar solo el gráfico en la rama actividad
+        shell: bash
+        run: |
+          set -euo pipefail
+          mv actividad.svg "$RUNNER_TEMP/actividad.svg"
+          if git ls-remote --exit-code --heads origin refs/heads/actividad > /dev/null; then
+            git fetch --no-tags origin refs/heads/actividad:refs/remotes/origin/actividad
+            git switch --create actividad --track origin/actividad
+          else
+            git switch --orphan actividad
+          fi
+          cp "$RUNNER_TEMP/actividad.svg" actividad.svg
+          git add -- actividad.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Actualizar la actividad pública de GitHub"
+            git push origin HEAD:refs/heads/actividad
+          fi
