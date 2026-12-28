@@ -2,11 +2,11 @@
 
 # Hola, soy Yancarlos Calderón 👋
 
-**Desarrollador backend junior** · Trujillo, Perú
+**Desarrollador web con enfoque en backend** · Trujillo, Perú
 
-Llevo más de diez años trabajando en transporte de carga pesada, entre la supervisión de flota y el control de combustible. Hoy desarrollo APIs REST con **Java y Spring Boot** y aplicaciones web con **C# y .NET**.
+Construyo APIs REST con **Java y Spring Boot** y aplicaciones web con **C# y .NET**. Completé los seis ciclos de **Computación e Informática en Cibertec**. En mis proyectos he diseñado bases de datos, conectado microservicios con RabbitMQ y automatizado pruebas con JUnit y Mockito.
 
-En el trabajo aprendí a preguntar quién conduce, qué unidad está disponible y cuántos galones se cargaron en cada viaje. En mis proyectos, esas preguntas se convierten en validaciones y pruebas automatizadas.
+Después de más de diez años en el transporte de carga pesada, hoy desarrollo herramientas para resolver problemas que conozco de primera mano. En **SisTransp** creé un módulo para registrar los galones de combustible y el costo de cada abastecimiento por viaje. En **SITRAC 360** trabajé con mi equipo para que el sistema valide la disponibilidad de conductores y unidades antes de confirmar un viaje.
 
 ## [SITRAC 360](https://github.com/yankardev/sitrac360) · Programación de viajes
 
@@ -30,4 +30,6 @@ El servicio revisa la disponibilidad antes de guardar el viaje. Si el conductor 
 
 `Java 21` `Spring Boot` `C#` `ASP.NET MVC` `MySQL` `SQL Server` `RabbitMQ` `Docker` `Git` `JUnit` `Mockito`
 
-Estudié Computación e Informática en **Cibertec** y busco una oportunidad como **desarrollador backend junior**.
+## Por qué comparto mis proyectos
+
+Más de una vez, un ejemplo bien explicado me ayudó a entender algo que no me salía al programar. Por eso comparto aquí lo que aprendo al desarrollar aplicaciones web, desde cómo planteo un problema hasta cómo pruebo la solución. Ojalá encuentres en mi código una idea que te sirva para tu propio proyecto.
