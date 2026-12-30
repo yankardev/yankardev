@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-labelledby="titulo descripcion" font-family="Segoe UI, Arial, Liberation Sans, sans-serif">
 <title id="titulo">Mi actividad pública en GitHub</title>
-<desc id="descripcion">1267 contribuciones en 50 días. Racha actual de 4 días, mejor racha de 7 días. Repositorios por lenguaje principal: Java (30), HTML (9), JavaScript (4), C# (1), CSS (1), Python (1)</desc>
+<desc id="descripcion">1267 contribuciones en 50 días. Racha actual de 0 días, mejor racha de 7 días. Repositorios por lenguaje principal: Java (30), HTML (9), JavaScript (4), C# (1), CSS (1), Python (1)</desc>
 <defs><linearGradient id="bg" x2=".85" y2=".7"><stop stop-color="#06170f"/><stop offset="1" stop-color="#0c251d"/></linearGradient></defs>
 <rect x="1" y="1" width="998" height="478" rx="17" fill="url(#bg)" stroke="#285441" stroke-width="2"/>
 <text x="34" y="36" font-size="22" font-weight="600" fill="#eefff7" text-anchor="start">Últimos 365 días</text>
-<text x="966" y="36" font-size="18" font-weight="400" fill="#c2dacf" text-anchor="end">30 dic 2025 – 29 dic 2026 (UTC)</text>
+<text x="966" y="36" font-size="18" font-weight="400" fill="#c2dacf" text-anchor="end">31 dic 2025 – 30 dic 2026 (UTC)</text>
 <path d="M34 51H966 M34 309H966" stroke="#315346"/>
 <text x="34" y="93" font-size="39" font-weight="700" fill="#64f7af" text-anchor="start">1 267</text>
 <text x="34" y="120" font-size="20" font-weight="400" fill="#c2dacf" text-anchor="start">Contribuciones</text>
 <text x="275" y="93" font-size="39" font-weight="700" fill="#f5fff9" text-anchor="start">50</text>
 <text x="275" y="120" font-size="20" font-weight="400" fill="#c2dacf" text-anchor="start">Días activos</text>
 <path d="M248 67v51" stroke="#30503e"/>
-<text x="516" y="93" font-size="39" font-weight="700" fill="#f5fff9" text-anchor="start">4 días</text>
+<text x="516" y="93" font-size="39" font-weight="700" fill="#f5fff9" text-anchor="start">0 días</text>
 <text x="516" y="120" font-size="20" font-weight="400" fill="#c2dacf" text-anchor="start">Racha actual</text>
 <path d="M489 67v51" stroke="#30503e"/>
 <text x="757" y="93" font-size="39" font-weight="700" fill="#f5fff9" text-anchor="start">7 días</text>
@@ -20,7 +20,6 @@
 <text x="27" y="195" font-size="16" font-weight="400" fill="#c2dacf" text-anchor="start">Lu</text>
 <text x="27" y="229" font-size="16" font-weight="400" fill="#c2dacf" text-anchor="start">Mi</text>
 <text x="27" y="263" font-size="16" font-weight="400" fill="#c2dacf" text-anchor="start">Vi</text>
-<rect x="66" y="199" width="14" height="14" rx="3" fill="#1b392f"/>
 <rect x="66" y="216" width="14" height="14" rx="3" fill="#1b392f"/>
 <text x="66" y="151" font-size="17" font-weight="400" fill="#c2dacf" text-anchor="start">ene</text>
 <rect x="66" y="233" width="14" height="14" rx="3" fill="#1b392f"/>
@@ -397,6 +396,7 @@
 <rect x="950" y="165" width="14" height="14" rx="3" fill="#1a9862"/>
 <rect x="950" y="182" width="14" height="14" rx="3" fill="#166448"/>
 <rect x="950" y="199" width="14" height="14" rx="3" fill="#1b392f"/>
+<rect x="950" y="216" width="14" height="14" rx="3" fill="#1b392f"/>
 <style>
       .snake { opacity:0 }
       @media (prefers-reduced-motion:no-preference) {
