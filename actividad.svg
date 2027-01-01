@@ -4,7 +4,7 @@
 <defs><linearGradient id="bg" x2=".85" y2=".7"><stop stop-color="#06170f"/><stop offset="1" stop-color="#0c251d"/></linearGradient></defs>
 <rect x="1" y="1" width="998" height="478" rx="17" fill="url(#bg)" stroke="#285441" stroke-width="2"/>
 <text x="34" y="36" font-size="22" font-weight="600" fill="#eefff7" text-anchor="start">Últimos 365 días</text>
-<text x="966" y="36" font-size="18" font-weight="400" fill="#c2dacf" text-anchor="end">1 ene 2026 – 31 dic 2026 (UTC)</text>
+<text x="966" y="36" font-size="18" font-weight="400" fill="#c2dacf" text-anchor="end">2 ene 2026 – 1 ene 2027 (UTC)</text>
 <path d="M34 51H966 M34 309H966" stroke="#315346"/>
 <text x="34" y="93" font-size="39" font-weight="700" fill="#64f7af" text-anchor="start">1 267</text>
 <text x="34" y="120" font-size="20" font-weight="400" fill="#c2dacf" text-anchor="start">Contribuciones</text>
@@ -20,8 +20,6 @@
 <text x="27" y="195" font-size="16" font-weight="400" fill="#c2dacf" text-anchor="start">Lu</text>
 <text x="27" y="229" font-size="16" font-weight="400" fill="#c2dacf" text-anchor="start">Mi</text>
 <text x="27" y="263" font-size="16" font-weight="400" fill="#c2dacf" text-anchor="start">Vi</text>
-<text x="66" y="151" font-size="17" font-weight="400" fill="#c2dacf" text-anchor="start">ene</text>
-<rect x="66" y="233" width="14" height="14" rx="3" fill="#1b392f"/>
 <rect x="66" y="250" width="14" height="14" rx="3" fill="#1b392f"/>
 <rect x="66" y="267" width="14" height="14" rx="3" fill="#1b392f"/>
 <rect x="83" y="165" width="14" height="14" rx="3" fill="#1b392f"/>
@@ -397,6 +395,7 @@
 <rect x="950" y="199" width="14" height="14" rx="3" fill="#1b392f"/>
 <rect x="950" y="216" width="14" height="14" rx="3" fill="#1b392f"/>
 <rect x="950" y="233" width="14" height="14" rx="3" fill="#1b392f"/>
+<rect x="950" y="250" width="14" height="14" rx="3" fill="#1b392f"/>
 <style>
       .snake { opacity:0 }
       @media (prefers-reduced-motion:no-preference) {
